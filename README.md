@@ -120,7 +120,7 @@ pipdeptree
 
 ## 许可证
 
-MIT License
+MITNC-1.0 License
 
 ## 相关资源
 
